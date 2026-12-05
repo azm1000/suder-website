@@ -340,8 +340,8 @@ AWARDS = [
          title="Lawyer of the Year 2026", sub="Best Lawyers · Land Use and Zoning Law · Cincinnati", url=""),
     dict(img="badge-chambers-2026.png", alt="Chambers USA Top Ranked 2026, Sean Suder",
          title="Chambers USA, Band 1", sub="Ohio Real Estate: Zoning/Land Use, every year since 2019", url=""),
-    dict(img="badge-best-law-firms-2026.png", alt="Best Law Firms 2026, ranked by Best Lawyers",
-         title="Best Law Firms 2026", sub="Ranked by Best Lawyers · United States", url=""),
+    dict(img="badge-best-law-firms-2027.png", alt="Best Law Firms 2027, ranked by Best Lawyers, United States",
+         title="Best Law Firms 2027", sub="Ranked by Best Lawyers · United States", url=""),
     dict(img=None, alt="", title="Chambers Spotlight Firm", sub=f"Cincinnati Real Estate · {SPOTLIGHT_YEARS}", url=""),
 ]
 
